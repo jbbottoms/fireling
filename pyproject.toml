@@ -1,0 +1,22 @@
+[project]
+name = "fireling"
+version = "0.1.0"
+description = "Unified Stealth Scraping + LLM Extraction — Firecrawl meets Scrapling"
+authors = [{name = "Jaret Bottoms", email = "jbbottoms@users.noreply.github.com"}]
+requires-python = ">=3.10"
+dependencies = [
+    "scrapling[all]",
+    "markdownify",
+    "httpx",
+]
+
+[project.optional-dependencies]
+api = ["fastapi", "uvicorn"]
+all = ["fastapi", "uvicorn"]
+
+[project.scripts]
+fireling = "fireling.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
